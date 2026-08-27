@@ -5,3 +5,5 @@ Go to the folder where you extracted the archive, run the .exe file, and enter t
 
 
 Make sure to select "automatic application" for the DNS; the program will automatically enable and disable the DNS specified in the configuration.
+
+<img width="488" height="223" alt="image" src="https://github.com/user-attachments/assets/f8db1d81-0558-4311-9f04-c471eb898a5f" />
